@@ -1,0 +1,6 @@
+slack_sdk 
+python-dotenv
+crewai 
+litellm 
+groq
+openpyxl
